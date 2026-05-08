@@ -1,0 +1,34 @@
+---
+title: "TJ"
+image: IMG_0044.jpg
+about:
+  template: jolla
+  image-shape: round
+  image-width: 15em
+links:
+  - text: Email
+    icon: envelope
+    href: tjg837@gmail.com
+  - text: GitHub
+    icon: github
+    href: https://github.com
+id: ppc
+---
+
+::: {#ppc}
+## Skills:
+
+-Good Problem solver
+
+-Strong Math skills
+
+-Multiple coding languages
+
+## Education:
+
+-Graduate of Green Mountain High School
+
+-Major in Stats and Probability
+
+-Minor in Finance and Econ
+:::

@@ -1,0 +1,20 @@
+---
+title: "Hobbies"
+image: Boardgames.jpg
+about:
+  template: jolla
+  image-shape: rectangle
+  image-width: 15em
+---
+
+## Board games:
+
+I've always loved playing board games and have been fairly good at them.
+
+## Reading:
+
+I love reading books its really relaxing. I love the epic fantasy genre and the dystopian genre
+
+## Hiking:
+
+Similar to reading its really relaxing and its fun to go outdoors.
